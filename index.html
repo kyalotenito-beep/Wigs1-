@@ -9,7 +9,20 @@
 <style>
 :root{--desk:#2a1b2e;--desk2:#43284a;--paper:#fcf8f5;--ink:#2b2230;--muted:#7d7185;--rose:#b8456b;--gold:#c9a45c;--line:#e8dde3;--card:#fff;
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--desk:#150d18;--desk2:#2a1b2e;--paper:#2f2433;--ink:#f3ebf1;--muted:#b3a5ba;--line:#463a4b;--card:#392c3e}}
+body{min-height:100vh;min-height:100dvh}
+@media (max-width:430px){
+  .wig .nm{font-size:3.7cqw}.wig .ty{font-size:3cqw}.wig .pr{font-size:4cqw}
+  .wig a,.wig .tag{font-size:3cqw}.low,.ribbon{font-size:2.8cqw}
+  .page h3{font-size:5cqw}.page h3 span{font-size:3.4cqw}
+  .rv{font-size:3.5cqw}.ct{font-size:3.8cqw}
+}
+@media (max-height:560px){
+  header{padding:6px 8px 0}header p{display:none}header h1{font-size:1.1rem}
+  .stage{padding:6px 0}nav{padding:2px 0 8px}.tools{padding-bottom:2px}
+  .book{width:min(94vw,780px,calc((100vh - 130px)*.74));width:min(94vw,780px,calc((100dvh - 130px)*.74))}
+}
+@media (min-width:1100px){header h1{font-size:2.4rem}}
+  @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--desk:#150d18;--desk2:#2a1b2e;--paper:#2f2433;--ink:#f3ebf1;--muted:#b3a5ba;--line:#463a4b;--card:#392c3e}}
 :root[data-theme="dark"]{--desk:#150d18;--desk2:#2a1b2e;--paper:#2f2433;--ink:#f3ebf1;--muted:#b3a5ba;--line:#463a4b;--card:#392c3e}
 html{scroll-padding-top:env(safe-area-inset-top,0px)}
 *{box-sizing:border-box}
@@ -19,7 +32,7 @@ header h1{font:700 clamp(1.3rem,4vw,2rem)/1.1 Fraunces,Georgia,serif;margin:0;le
 header p{margin:4px 0 0;font-size:.85rem;color:#cdbfd3}
 /* ===== BOOK ===== */
 .stage{perspective:2200px;padding:14px 0 10px;width:100%;display:flex;justify-content:center}
-.book{position:relative;container-type:inline-size;width:min(92vw,600px,calc((100vh - 190px)*.74));aspect-ratio:37/50;transform-style:preserve-3d;transform:rotateX(6deg)}
+.book{position:relative;container-type:inline-size;width:min(94vw,780px,calc((100vh - 210px)*.74));width:min(94vw,780px,calc((100dvh - 210px)*.74));aspect-ratio:37/50;transform-style:preserve-3d;transform:rotateX(6deg)}
 .book::before{content:"";position:absolute;inset:-2.5% -2% -2.5% -3%;background:#6d2d49;border-radius:4px 14px 14px 4px;box-shadow:0 30px 50px rgba(0,0,0,.55);transform:translateZ(-14px)}
 .leaf{position:absolute;inset:0;transform-origin:left center;transform-style:preserve-3d;transition:transform 1s cubic-bezier(.45,.05,.25,1);cursor:pointer}
 .leaf.flipped{transform:rotateY(-180deg)}
@@ -110,7 +123,7 @@ nav span{min-width:90px;text-align:center;font-size:.9rem;color:#cdbfd3}
      WIGS list below. Names: no spaces, lowercase, same spelling as GitHub.
    ===================================================================== */
 const IMAGES = {
-  folder: "wigs/",
+  folder: "",
   logo: "logo.jpg",
   wigs: [
     "image1.jpg",  "image2.jpg",  "image3.jpg",  "image4.jpg",
@@ -166,9 +179,9 @@ const WIGS = [
    4) CUSTOMER REVIEWS (stars 1-5). Use real comments only.
    ===================================================================== */
 const REVIEWS = [
-  {name:"Customer name", stars:5, text:"Replace this with a real comment from your customer."},
-  {name:"Customer name", stars:5, text:"Replace this with a real comment from your customer."},
-  {name:"Customer name", stars:5, text:"Replace this with a real comment from your customer."}
+  {name:"tico", stars:5, text:"Delivered on time."},
+  {name:"maggie", stars:5, text:"Got my favorite human hair."},
+  {name:"Nesh", stars:4.3, text:"exactly as i orderd."}
 ];
 
 /* =====================================================================
